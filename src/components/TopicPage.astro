@@ -4,8 +4,7 @@ import { siteConfig } from '../config/site';
 
 interface Section {
   heading: string;
-  // Inline HTML is allowed here (our own, trusted content). Keep it simple:
-  // paragraphs, lists and <strong> only.
+  // Inline HTML is allowed here for editorial copy we control.
   body: string;
 }
 
@@ -23,12 +22,13 @@ const baseUrl = siteConfig.baseUrl;
 const url = `${baseUrl}/en/${slug}/`;
 // English-only topic pages: advertise only en + x-default so we never point
 // hreflang at non-existent km/zh variants.
-const alternates = { en: url, xDefault: url };
+const alternates = { en: url, 'x-default': url };
 const homeUrl = `${baseUrl}/en/`;
 ---
 
 <BaseLayout title={title} description={description} alternates={alternates}>
-  <article class="mx-auto max-w-3xl px-4 py-10">
+  <Fragment slot="head"><slot name="head" /></Fragment>
+  <article id="overview" class="mx-auto max-w-3xl px-4 pt-20 pb-10">
     <nav aria-label="Breadcrumb" class="mb-6 text-sm text-gray-500">
       <a href={homeUrl} class="hover:underline">Home</a>
       <span class="px-2">›</span>
@@ -37,6 +37,7 @@ const homeUrl = `${baseUrl}/en/`;
 
     <h1 class="mb-3 text-3xl font-bold text-gray-900 sm:text-4xl">{title}</h1>
     <p class="mb-8 text-lg leading-relaxed text-gray-600">{intro}</p>
+    <slot name="after-intro" />
 
     {sections.map((s) => (
       <section class="mb-8">
@@ -44,6 +45,7 @@ const homeUrl = `${baseUrl}/en/`;
         <div class="leading-relaxed text-gray-700" set:html={s.body} />
       </section>
     ))}
+    <slot />
 
     <p class="mt-10 border-t border-gray-200 pt-4 text-sm text-gray-500">
       Last reviewed {updated}. Crab prices, cooking fees and transport options change — confirm the current situation at the market before you buy.

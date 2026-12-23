@@ -1,10 +1,38 @@
 ---
 import TopicPage from '../../components/TopicPage.astro';
+import { attraction, siteConfig } from '../../config/site';
+
+const slug = 'kep-day-trip-from-kampot';
+const title = 'Kep Crab Market Day Trip from Kampot: Itinerary';
+const description = 'Plan a Kep Crab Market day trip from Kampot with a self-guided itinerary, transport and weather tips, and an optional guided countryside tour.';
+const listing = 'https://www.viator.com/en-MY/tours/Sihanoukville/Full-day-with-Countryside-tour-Kep/d24634-443030P2';
+const bookingUrl = `${listing}?pid=P00339361&mcid=42383&medium=link&campaign=kepcrabmarket`;
+const article = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  inLanguage: 'en',
+  mainEntityOfPage: `${siteConfig.baseUrl}/en/${slug}/`,
+  dateModified: '2026-12-23',
+};
 
 const sections = [
   {
     heading: 'Why Kampot → Kep works as a day trip',
-    body: `<p>Kampot and Kep are close enough that a relaxed day trip is easy: you can keep Kampot as your base, spend the morning there, and be at the Kep Crab Market for lunch. The drive is only about <strong>35–45 minutes</strong>, so you are not rushed.</p>`,
+    body: `<p>Kampot and Kep are close enough that a relaxed day trip is easy: you can keep Kampot as your base, spend the morning there, and be at the Kep Crab Market for lunch. Allow about <strong>35–45 minutes</strong> each way before any stops, with extra time for traffic and your choice of ride.</p>`,
+  },
+  {
+    heading: 'Three stops to plan around',
+    body: `<ol class="space-y-3">
+      <li><h3 class="font-semibold">1. Kep Crab Market</h3><p>Start at the seafood stalls on the seafront. If you want a crab cooked, ask about the seafood price and the cooking charge separately before agreeing.</p></li>
+      <li><h3 class="font-semibold">2. Kep Beach and the Crab King statue</h3><p>Follow the waterfront toward <a class="underline" href="/en/attractions/kep-beach/">Kep Beach</a>. The <a class="underline" href="/en/attractions/kep-crab-statue/">Crab King statue</a> is near the beach, about 1.5 km from the market. Give your driver the market name for the lunch stop.</p></li>
+      <li><h3 class="font-semibold">3. Kep National Park</h3><p>If you want a forest walk, use the <a class="underline" href="/en/attractions/kep-national-park/">park guide</a> to find the entrance and choose a route that fits the daylight and your return ride.</p></li>
+    </ol>`,
+  },
+  {
+    heading: 'What to eat and what to combine it with',
+    body: `<p>Kep pairs naturally with <strong>Kampot pepper</strong> (the crab-and-pepper combo is the local signature), with <strong>Kep National Park</strong> for a short forest walk, and with nearby <strong>Rabbit Island (Koh Tonsay)</strong> if you want beach time. For a seafood lunch, the <a class="underline" href="/en/how-to-buy-crab/">guide to buying crab</a> explains how to order by weight and arrange cooking.</p>`,
   },
   {
     heading: 'A simple itinerary',
@@ -17,23 +45,89 @@ const sections = [
     </ul>`,
   },
   {
-    heading: 'Transport and timing tips',
-    body: `<p>Hire a <strong>return tuk-tuk or taxi</strong> for the day so the ride back is sorted — agree the waiting time and round-trip fare up front. If you prefer independence, a motorbike gives you the freedom to stop at pepper farms and viewpoints along the way. Build in buffer time: crab is best at lunch, and the beach light is best later in the day.</p>`,
+    heading: 'When to go',
+    body: `<p>Go earlier if watching the seafood trade matters most. Late morning suits a lunch-led trip, and later light suits a waterfront walk. Check the <a class="underline" href="/en/#weather">Kep weather</a> before choosing a trail or arranging a boat.</p>`,
   },
   {
-    heading: 'What to combine it with',
-    body: `<p>Kep pairs naturally with <strong>Kampot pepper</strong> (the crab-and-pepper combo is the local signature), with <strong>Kep National Park</strong> for a short forest walk, and with nearby <strong>Rabbit Island (Koh Tonsay)</strong> if you want beach time added to the day.</p>`,
+    heading: 'Transport and timing tips',
+    body: `<p>Hire a <strong>return tuk-tuk or taxi</strong> for the day so the ride back is sorted. Agree on the waiting time and round-trip fare up front. A motorbike gives experienced riders flexibility to stop at pepper farms and viewpoints along the way. The <a class="underline" href="/en/how-to-get-there/">directions guide</a> covers the ride from Kampot and getting around Kep.</p>`,
+  },
+  {
+    heading: 'Before you leave Kampot',
+    body: `<p>Save the market pin and the driver’s contact before you set out. If you are aiming for <a class="underline" href="/en/attractions/koh-tonsay/">Rabbit Island</a>, confirm outbound and return boat arrangements at the pier before treating it as part of the day.</p>`,
+  },
+  {
+    heading: 'How much time to allow',
+    body: `<p>For half a day, keep the market and the waterfront together. With a full day, add either a park walk or a pepper farm and leave room for the drive. Give Rabbit Island its own time window if boat travel is a priority.</p>`,
+  },
+  {
+    heading: 'Which plan suits you?',
+    body: `<p>Go independently if you want time to shop, eat slowly or adjust the day around children. The guided countryside trip suits visitors who want transport and several Kampot-area stops arranged together. The operator lists wheelchair access as unavailable. If you need step-free travel, arrange a vehicle to suit you and ask about drop-off points before setting out.</p>`,
   },
 ];
 
-const updated = 'October 2026';
+const questions = [
+  ['Do I need a ticket or a reservation for the market?', 'You can walk into Kep Crab Market free of charge. Buy food or arrange cooking directly at the market if you wish.'],
+  ['Which pin should I send to my driver?', 'Send the Kep Crab Market pin below. If you also want the giant crab statue, share its separate pin when you plan the next stop.'],
+  ['How can I see the morning catch and still have lunch in Kep?', 'Make the market your first stop, then take a short waterfront break before returning for lunch. Arriving only at lunch may mean missing some of the morning trading.'],
+  ['What should I confirm when hiring a tuk-tuk?', 'Ask for the total fare, whether the driver waits, how long they will wait, and where you will meet if you finish at the beach instead of at the market.'],
+  ['How do I compare crab prices at the stalls?', 'Ask the price for the same size or grade at two stalls, check the weight, and ask what cooking costs before you order.'],
+  ['Is it better to take cash or rely on a card?', 'Take small cash notes for stalls and cooking charges. Check your restaurant’s payment options before ordering if you want to pay by card.'],
+  ['What can we do in steady rain?', 'Keep the stop short and choose a covered lunch spot. Save exposed viewpoints and forest paths for conditions that suit the walk.'],
+  ['How can I keep walking to a minimum?', 'Arrange drop-off and pickup close to the market and take a separate ride to the beach if you have time. Check the exact pickup point with the driver.'],
+  ['Can I fit a boat trip to Rabbit Island into the same day?', 'Only if the pier confirms a return that gives you time to get back to Kampot. If you cannot confirm one, keep the mainland itinerary and plan the island separately.'],
+  ['Where does the guided Viator tour start?', 'The operator lists a meeting point opposite Epic Arts Café in Kampot. Check your booking for the meeting point and whether pickup is available at your address.'],
+  ['What should I budget separately on the guided tour?', 'The listing excludes food and lists separate charges for some pepper-farm services. Review what is included for your date and budget for lunch and extras.'],
+  ['Can I sit down for lunch during the guided market stop?', 'Check the group’s departure time with your guide before ordering. If the stop is too short for the meal you want, ask the guide about food at another stop.'],
+];
 ---
 
 <TopicPage
-  slug="kep-day-trip-from-kampot"
-  title="Kep Crab Market Day Trip from Kampot: Itinerary"
-  description="Plan a Kampot to Kep day trip around the Crab Market: a simple itinerary, transport tips, timing and what to combine it with for a relaxed Cambodia coast day out."
+  slug={slug}
+  title={title}
+  description={description}
   intro="A Kampot-to-Kep day trip is one of the easiest and most rewarding runs on Cambodia's coast. Here is a workable plan built around lunch at the crab market."
-  updated={updated}
+  updated="December 2026"
   sections={sections}
-/>
+>
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(article)} />
+
+  <section slot="after-intro" class="mb-8 rounded-xl border border-sky-200 bg-sky-50 p-4 sm:p-6" aria-labelledby="guided-tour">
+    <h2 id="guided-tour" class="text-2xl font-semibold text-sky-950">Optional guided countryside tour from Kampot</h2>
+    <p class="mt-2 leading-relaxed text-gray-700">This 7–8 hour tour includes a local guide and tuk-tuk transport, with about 90 minutes at Kep Crab Market on the listed itinerary. Meals are separate. The market is public and free to visit independently.</p>
+    <p id="viator-disclosure" class="mt-4 mb-2 text-sm text-gray-800"><strong>Affiliate disclosure:</strong> We may earn a commission if you book through this link.</p>
+    <a
+      href={bookingUrl}
+      rel="sponsored nofollow noopener noreferrer"
+      aria-describedby="viator-disclosure"
+      class="box-border inline-flex min-h-[64px] w-full items-center justify-center rounded-lg bg-sky-800 px-4 py-2 text-center font-semibold text-white hover:bg-sky-900 focus-visible:outline-[3px] focus-visible:outline-offset-4 focus-visible:outline-sky-950 md:w-[280px]"
+    >Check availability on Viator</a>
+    <ul class="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm text-sky-900">
+      <li><a class="underline" href="/en/privacy-policy/">Site privacy policy</a></li>
+      <li><a class="underline" href="https://www.viator.com/en-MY/support/privacyPolicy">Viator privacy and cookies</a></li>
+      <li><a class="underline" href="/en/terms-of-service/#commercial-use">Commercial reuse and image rights</a></li>
+      <li><a class="underline" href="/en/#weather">Kep weather</a></li>
+    </ul>
+  </section>
+
+  <section class="mb-8" aria-labelledby="day-trip-faq">
+    <h2 id="day-trip-faq" class="mb-2 text-2xl font-semibold text-gray-900">Frequently asked questions</h2>
+    <div class="divide-y divide-gray-200 rounded-lg border border-gray-200">
+      {questions.map(([question, answer]) => (
+        <details class="px-4 py-3">
+          <summary class="cursor-pointer font-medium text-gray-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-800">{question}</summary>
+          <p class="mt-2 leading-relaxed text-gray-700">{answer}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+
+  <section aria-labelledby="plan-your-visit">
+    <h2 id="plan-your-visit" class="mb-2 text-2xl font-semibold text-gray-900">Plan your visit</h2>
+    <ul class="flex flex-wrap gap-x-4 gap-y-2 text-sky-900">
+      <li><a class="underline" href={attraction.mapsUrl}>Kep Crab Market map pin</a></li>
+      <li><a class="underline" href="/en/crab-prices/">Crab prices and cooking fees</a></li>
+      <li><a class="underline" href={listing}>Viator itinerary and inclusions</a></li>
+    </ul>
+  </section>
+</TopicPage>

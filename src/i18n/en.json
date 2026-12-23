@@ -75,7 +75,7 @@
     "body": [
       "Kep Crab Market (ផ្សារក្ដាមក្រុងកែប) is the best-known landmark of Kep, a small coastal province in southern Cambodia. It sits on the Gulf of Thailand, where fishing boats land their catch and vendors sell crab, fish, and shellfish straight from the water.",
       "The market is simple and working-class rather than polished. Wooden and tin stalls line the shore; ice boxes hold the day's crab; a short drive away, near Kep Beach, the giant red 'Crab King' monument has become the town's symbol.",
-      "This guide is independent and non-commercial. We describe the place, its history, and its practical details so you can visit with realistic expectations — without promoting any single vendor or business."
+      "This independent guide describes the market, its history and what to expect on your visit. We identify optional affiliate links where they appear."
     ]
   },
   "history": {
@@ -401,7 +401,7 @@
   },
   "facilities": {
     "title": "Nearby Public Facilities",
-    "intro": "Kep Crab Market is a compact public market by the sea. The following practical services are available in and around Kep town. As an independent, non-profit guide we do not recommend or rank any specific business — we only describe the types of services you may find.",
+    "intro": "Kep Crab Market is a compact public market by the sea. This section describes the practical services available in and around Kep town.",
     "items": [
       {
         "icon": "🚻",
@@ -960,7 +960,7 @@
   },
   "footer": {
     "siteName": "Kep Crab Market",
-    "tagline": "An independent, non-commercial visitor guide to Kep Crab Market, Kep, Cambodia.",
+    "tagline": "An independent visitor guide to Kep Crab Market, Kep, Cambodia.",
     "navTitle": "Sections",
     "langTitle": "Languages",
     "links": {
@@ -969,8 +969,8 @@
       "terms": "Terms of Service",
       "cookie": "Cookie Settings"
     },
-    "rights": "© {year} Kep Crab Market Guide. An independent, non-commercial information project.",
-    "disclaimer": "This is a non-commercial, informational guide compiled from public sources. Details such as hours, facilities, and services can change — verify locally before you travel. We do not recommend or rank any business.",
+    "rights": "© {year} Kep Crab Market Guide. An independent travel information project.",
+    "disclaimer": "This independent guide draws on public sources. Hours, facilities and services can change. Verify locally before you travel. We identify optional affiliate links where they appear.",
     "imageRights": "Image rights: all images displayed on this website remain the property and copyright of their original photographers."
   },
   "faq": {
@@ -1063,10 +1063,10 @@
   },
   "legal": {
     "title": "Legal",
-    "intro": "This is a non-commercial, independent information guide. We are not affiliated with any vendor, business, or government body in Kep.",
+    "intro": "This is an independent visitor guide to Kep. We may earn a commission from bookings through clearly marked affiliate links.",
     "privacy": {
       "title": "Privacy Policy",
-      "updated": "Last updated: 17 November 2026",
+      "updated": "Last updated: 23 December 2026",
       "body": [
         {
           "heading": "Information we collect",
@@ -1090,7 +1090,8 @@
         {
           "heading": "Third-party services",
           "paragraphs": [
-            "The site links to Google Maps. Google Analytics is loaded only when you opt in to analytics cookies. Third-party websites have their own privacy policies."
+            "The site links to Google Maps. Google Analytics is loaded only when you opt in to analytics cookies. Third-party websites have their own privacy policies.",
+            "If you follow a marked Viator affiliate link, the link sends referral information to Viator. Viator may use cookies or similar technologies on its own site to attribute a booking. Viator handles bookings and personal data under its own privacy and cookie terms, separately from this site’s analytics preference."
           ]
         },
         {
@@ -1109,7 +1110,7 @@
     },
     "terms": {
       "title": "Terms of Service",
-      "updated": "Last updated: 17 November 2026",
+      "updated": "Last updated: 23 December 2026",
       "body": [
         {
           "heading": "Access and use",
@@ -1120,7 +1121,7 @@
         {
           "heading": "Use of content",
           "paragraphs": [
-            "All content on this website is provided for informational purposes only. We are an independent third-party travel information website and are not affiliated with any tourist attraction, government agency, or commercial operator."
+            "This is an independent third-party travel guide for informational use. We may earn a commission from bookings made through clearly marked Viator affiliate links. Viator and the tour operator handle the booking and service under their own terms."
           ]
         },
         {
@@ -1130,9 +1131,11 @@
           ]
         },
         {
+          "id": "commercial-use",
           "heading": "Intellectual property",
           "paragraphs": [
-            "Original site text and design are protected as applicable. Photographs remain the property and copyright of their original photographers. See our dedicated Sources page for references and map links."
+            "Original site text and design are protected as applicable. Photographs remain the property and copyright of their original photographers. See our dedicated Sources page for references and map links.",
+            "This guide grants no new rights to reuse photographs. For commercial reuse, check the terms for the specific material and obtain permission from the relevant rights holder when required."
           ]
         },
         {

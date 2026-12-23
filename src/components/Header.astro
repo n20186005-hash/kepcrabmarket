@@ -2,6 +2,11 @@
 import { getLangFromUrl, getI18n } from '../i18n/ui';
 import LanguageSwitcher from './LanguageSwitcher.astro';
 
+interface Props {
+  alternates?: Record<string, string>;
+}
+
+const { alternates } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const { messages } = getI18n(Astro.url);
 
@@ -106,7 +111,7 @@ const infoNav = infoPaths.map((path, i) => ({ href: `${prefix}/${path}/`, label:
     </nav>
 
     <div class="flex items-center gap-1">
-      <LanguageSwitcher lang={lang} />
+      <LanguageSwitcher lang={lang} alternates={alternates} />
 
       <button
         id="menu-toggle"
