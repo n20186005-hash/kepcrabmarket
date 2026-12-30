@@ -1,6 +1,5 @@
 ---
 import { getI18n } from '../i18n/ui';
-import WeatherLive from './WeatherLive.astro';
 const { lang, messages } = getI18n(Astro.url);
 const w = messages.weather;
 const s = w.seasonal;
@@ -10,21 +9,11 @@ const s = w.seasonal;
     <h2 class="text-3xl font-bold text-gray-900">{w.title}</h2>
     <p class="mt-2 max-w-3xl text-gray-600">{w.intro}</p>
 
-    <!-- Live conditions: rendered on demand in the edge runtime, the rest of the
-         page stays prerendered. -->
-    <div class="mt-8">
-      <WeatherLive locale={lang} server:defer>
-        <div slot="fallback" class="rounded-3xl border border-black/5 bg-white p-6 shadow-sm sm:p-8">
-          <div class="h-5 w-56 animate-pulse rounded bg-gray-100"></div>
-          <div class="mt-6 h-12 w-40 animate-pulse rounded bg-gray-100"></div>
-          <div class="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-4">
-            <div class="h-10 animate-pulse rounded bg-gray-100"></div>
-            <div class="h-10 animate-pulse rounded bg-gray-100"></div>
-            <div class="h-10 animate-pulse rounded bg-gray-100"></div>
-            <div class="h-10 animate-pulse rounded bg-gray-100"></div>
-          </div>
-        </div>
-      </WeatherLive>
+    <div class="mt-8 rounded-3xl border border-black/5 bg-white p-6 shadow-sm sm:p-8">
+      <a class="inline-flex min-h-16 w-full items-center justify-center rounded-2xl bg-sky-800 px-4 py-3 text-center font-semibold text-white hover:bg-sky-900 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-900"
+        href={`https://www.cambodiameteo.com/forecast?areaid=21&lang=${lang === 'km' ? 'km' : 'en'}&menu=116`} rel="noreferrer" data-astro-prefetch="false">
+        {w.officialForecast}
+      </a>
     </div>
 
     {/* Standing climate notes — useful regardless of today's readings. */}

@@ -18,6 +18,7 @@ export const prerender = true;
  * disagree about which URL represents which language.
  */
 const pages = [
+  { path: 'kep-travel-map', priority: '0.8' },
   { path: '', priority: '1.0' },
   { path: 'privacy-policy', priority: '0.3' },
   { path: 'terms-of-service', priority: '0.3' },

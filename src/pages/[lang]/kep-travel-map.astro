@@ -1,0 +1,7 @@
+---
+import KepMap from '../../components/KepMap.astro';
+export function getStaticPaths() {
+  return ['en','zh'].map(lang => ({ params: { lang } }));
+}
+---
+<KepMap lang={Astro.params.lang as 'en' | 'zh'} />

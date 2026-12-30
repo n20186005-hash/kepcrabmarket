@@ -592,8 +592,9 @@
     "note": "This section is written for general orientation rather than as a scientific or legal reference. Species, ecological relationships and local practices vary, and rules on fishing and protected species are set by the relevant authorities. For authoritative detail, consult Cambodia's fisheries and environment agencies, or published research on the Gulf of Thailand."
   },
   "weather": {
-    "title": "Weather, Live Advice & 7-Day Outlook",
-    "intro": "Live readings for the market itself, translated straight into what to do about them: what to wear, how to plan the day, what to pack, and which coastal or hill cautions apply right now. The seasonal picture for choosing when to visit follows below.",
+    "title": "Kep weather and seasonal guide",
+    "intro": "Check the forecast date, wind and rain before heading to the market. Use the seasonal table below to choose a month.",
+    "officialForecast": "Kep forecast · Cambodia Department of Meteorology",
     "items": [
       {
         "icon": "🌡️",
@@ -801,12 +802,14 @@
           "advice": "Check boat sailings and road conditions before setting out and keep your schedule flexible. Waterproof bags, and a covered seafood meal at the market, are the sensible plan."
         }
       ],
-      "note": "Seasonal guidance combines 1991–2020 long-term monthly climate averages (temperature, rainfall and wind) with published regional marine and coastal ecology references, and is intended for trip planning only. For any given day, trust the live readings at the top of this section and any local notices at the market."
+      "note": "Seasonal guidance combines 1991–2020 long-term monthly climate averages (temperature, rainfall and wind) with published regional marine and coastal ecology references, and is intended for trip planning only. Use the official forecast and local notices for the day of your visit."
     }
   },
   "tides":   {
     "title": "Tides at Kep",
-    "intro": "Kep faces a shallow, semi-enclosed gulf, where the water makes roughly one high and one low a day — each about 50 minutes later than the day before. The tide is the real clock on this waterfront: it decides when the boats come in, when the mudflats appear and when the quay is at its best.",
+    "intro": "Water levels change along the quay. Check the date and area on the coastal forecast before arranging a boat.",
+    "officialMarine": "Coastal wind and waves · Cambodia Department of Meteorology",
+    "pierAdvice": "The marine forecast covers wind and waves. We have no verified tide table for this quay. Check posted notices and ask pier staff about local tides, sailing conditions and the last return before boarding.",
     "live": {
       "title": "The water right now",
       "updated": "Predicted for {time} local time",
@@ -847,7 +850,7 @@
         {
           "icon": "🦀",
           "title": "At low water",
-          "desc": "The sea pulls back to leave a broad apron of mud and rock. Herons, egrets and terns work the exposed ground, and you can walk out over seabed that floated boats an hour earlier. Wear shoes you do not mind losing to the mud."
+          "desc": "At low water, watch for shorebirds on the exposed mud from firm ground. Stay off the flats."
         },
         {
           "icon": "🌗",
@@ -856,8 +859,8 @@
         },
         {
           "icon": "⏱️",
-          "title": "Why the times keep moving",
-          "desc": "The moon rises about 50 minutes later each day, so high and low water arrive about 50 minutes later too, drifting all the way round the clock over a month. Never carry yesterday's time over to today."
+          "title": "Tide times change",
+          "desc": "Check local information each day. Yesterday’s high and low water times cannot reliably predict today’s."
         }
       ]
     },
@@ -875,7 +878,7 @@
         },
         {
           "term": "Slack water",
-          "desc": "The brief pause at high or low water when the current stops and reverses. Usually the calmest and safest water of the day."
+          "desc": "A period of weak tidal current that can occur before or after high or low water. It does not guarantee safe swimming."
         },
         {
           "term": "Tidal range",
@@ -891,7 +894,7 @@
         }
       ]
     },
-    "note": "Heights are predictions from a global tidal model, referenced to mean sea level rather than to a local chart datum, and they are not corrected against a tide gauge. Treat the times as accurate to roughly 15 minutes and the heights to a few centimetres. For anything that matters — a walk out onto the flats, a boat trip, wading near the rocks — check the water against the shore yourself before you commit."
+    "note": "These terms help you read local notices. Follow instructions from pier staff and keep landing areas clear."
   },
   "tips": {
     "title": "Visitor Tips",
@@ -1066,7 +1069,7 @@
     "intro": "This is an independent visitor guide to Kep. We may earn a commission from bookings through clearly marked affiliate links.",
     "privacy": {
       "title": "Privacy Policy",
-      "updated": "Last updated: 23 December 2026",
+      "updated": "Last updated: 30 December 2026",
       "body": [
         {
           "heading": "Information we collect",
@@ -1091,7 +1094,8 @@
           "heading": "Third-party services",
           "paragraphs": [
             "The site links to Google Maps. Google Analytics is loaded only when you opt in to analytics cookies. Third-party websites have their own privacy policies.",
-            "If you follow a marked Viator affiliate link, the link sends referral information to Viator. Viator may use cookies or similar technologies on its own site to attribute a booking. Viator handles bookings and personal data under its own privacy and cookie terms, separately from this site’s analytics preference."
+            "If you follow a marked Viator affiliate link, the link sends referral information to Viator. Viator may use cookies or similar technologies on its own site to attribute a booking. Viator handles bookings and personal data under its own privacy and cookie terms, separately from this site’s analytics preference.",
+            "Weather and marine forecasts open on Cambodia’s Department of Meteorology website only when you follow a link. That site receives your connection details, including your IP address, under its own privacy practices."
           ]
         },
         {
